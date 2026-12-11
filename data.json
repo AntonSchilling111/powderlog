@@ -2,7 +2,7 @@
   "meta": {
     "app": "Powderlog",
     "schema_version": 1,
-    "updated_at": "2026-12-11T05:56+01:00",
+    "updated_at": "2026-12-11T09:09+01:00",
     "updated_by": "update_agent.py",
     "notes": "Statische Felder sind Näherungswerte und vom Agenten zu verifizieren. Live-Felder (null) werden vom Update-Agenten gefüllt. Nie Werte erfinden: unbekannt = null. Webcams: nur Verweise auf die Betreiberseiten (page_url), keine eingebetteten Bilder; image_url bleibt null, bis eine offizielle Bild-URL freigegeben ist.",
     "units": {
@@ -107,21 +107,21 @@
         "error": "https://www.obertauern.com/en/snow-report.html: HTTP Error 404: Not Found",
         "model": {
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
-          "base_cm": 33,
-          "summit_cm": 36,
-          "new_24h_cm": 4.5,
-          "new_72h_cm": 17.9,
-          "updated_at": "2026-12-11T05:55+01:00"
+          "base_cm": 35,
+          "summit_cm": 44,
+          "new_24h_cm": 4.3,
+          "new_72h_cm": 19.3,
+          "updated_at": "2026-12-11T09:09+01:00"
         }
       },
       "weather": {
         "temp_base": -1.4,
-        "temp_summit": -6.2,
-        "wind_summit": 32.7,
-        "gusts": 76.0,
-        "freezing_level": 1720.0,
+        "temp_summit": -6.4,
+        "wind_summit": 36.7,
+        "gusts": 67.0,
+        "freezing_level": 1710.0,
         "forecast_window": null,
-        "updated_at": "2026-12-11T05:55+01:00",
+        "updated_at": "2026-12-11T09:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -487,7 +487,7 @@
             "name": "Zentral",
             "type": "4 seat chairlift",
             "hours": null,
-            "status": "open",
+            "status": "hold",
             "area": "Obertauern",
             "stale": false
           },
@@ -501,10 +501,10 @@
           }
         ],
         "listed": 26,
-        "open": 22,
+        "open": 21,
         "expected_total": 26,
         "partial": false,
-        "fetched_at": "2026-12-11T05:56+01:00",
+        "fetched_at": "2026-12-11T09:09+01:00",
         "stale": false,
         "error": null,
         "note": "Status aus Symbolen der Seite; unbekannte Symbole werden als 'unknown' gespeichert.",
@@ -542,27 +542,27 @@
             "date": "2026-12-11",
             "d": "Fr 11.12.",
             "hi": 0.3,
-            "lo": -7.6,
+            "lo": -7.3,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 10.92,
-            "snow_summit_cm": 10.92
+            "snow_base_cm": 10.22,
+            "snow_summit_cm": 10.64
           },
           {
             "date": "2026-12-12",
             "d": "Sa 12.12.",
-            "hi": -5.9,
+            "hi": -5.7,
             "lo": -7.0,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 6.42,
-            "snow_summit_cm": 7.23
+            "snow_base_cm": 6.67,
+            "snow_summit_cm": 7.91
           },
           {
             "date": "2026-12-13",
             "d": "So 13.12.",
             "hi": -0.5,
-            "lo": -6.8,
+            "lo": -6.9,
             "p": 88,
             "t": "snow",
             "snow_base_cm": 3.99,
@@ -581,7 +581,7 @@
           {
             "date": "2026-12-15",
             "d": "Di 15.12.",
-            "hi": 2.9,
+            "hi": 3.4,
             "lo": -2.1,
             "p": 80,
             "t": "snow",
@@ -591,8 +591,8 @@
           {
             "date": "2026-12-16",
             "d": "Mi 16.12.",
-            "hi": 5.8,
-            "lo": -0.6,
+            "hi": 7.7,
+            "lo": 3.2,
             "p": 15,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -601,15 +601,15 @@
           {
             "date": "2026-12-17",
             "d": "Do 17.12.",
-            "hi": 2.7,
-            "lo": -6.2,
+            "hi": 3.6,
+            "lo": 1.2,
             "p": 17,
             "t": "precip",
             "snow_base_cm": 0.0,
             "snow_summit_cm": 0.0
           }
         ],
-        "updated_at": "2026-12-11T05:55+01:00"
+        "updated_at": "2026-12-11T09:09+01:00"
       }
     },
     {
@@ -658,7 +658,7 @@
           }
         ],
         "new_reported_cm": null,
-        "fetched_at": "2026-12-11T05:55+01:00",
+        "fetched_at": "2026-12-11T09:09+01:00",
         "source_name": null,
         "source_note": null,
         "error": "Lech Zürs (Vorarlberg): keine Schneehöhen im Seitentext gefunden (Seite geändert, per JavaScript geladen oder keine Meldung)",
@@ -668,11 +668,11 @@
             "name": "Tirol Werbung (St. Anton)",
             "url": "https://www.tirol.at/reiseservice/schneehoehen/schneehoehen-st-anton",
             "note": null,
-            "base_cm": 0,
-            "summit_cm": 0,
-            "new_reported_cm": 0,
+            "base_cm": 60,
+            "summit_cm": 145,
+            "new_reported_cm": 35,
             "measured_at": null,
-            "fetched_at": "2026-12-11T05:55+01:00",
+            "fetched_at": "2026-12-11T09:09+01:00",
             "stale": false,
             "error": null
           },
@@ -685,32 +685,32 @@
             "summit_cm": null,
             "new_reported_cm": null,
             "measured_at": null,
-            "fetched_at": "2026-12-11T05:55+01:00",
+            "fetched_at": "2026-12-11T09:09+01:00",
             "stale": true,
             "error": "keine Schneehöhen im Seitentext gefunden (Seite geändert, per JavaScript geladen oder keine Meldung)"
           }
         ],
         "model": {
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
-          "base_cm": 59,
-          "summit_cm": 65,
-          "new_24h_cm": 29.1,
-          "new_72h_cm": 44.6,
-          "updated_at": "2026-12-11T05:55+01:00"
+          "base_cm": 79,
+          "summit_cm": 83,
+          "new_24h_cm": 31.4,
+          "new_72h_cm": 48.8,
+          "updated_at": "2026-12-11T09:09+01:00"
         }
       },
       "weather": {
-        "temp_base": 0.9,
-        "temp_summit": -9.1,
-        "wind_summit": 34.6,
-        "gusts": 73.4,
-        "freezing_level": 1940.0,
+        "temp_base": 0.6,
+        "temp_summit": -9.3,
+        "wind_summit": 38.2,
+        "gusts": 72.0,
+        "freezing_level": 1930.0,
         "forecast_window": {
           "from": "2026-12-12T08:00",
           "to": "2026-12-12T16:00",
-          "max_gust": 38.5
+          "max_gust": 39.6
         },
-        "updated_at": "2026-12-11T05:55+01:00",
+        "updated_at": "2026-12-11T09:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -1069,26 +1069,10 @@
       "lift_status": {
         "items": [
           {
-            "name": "Auenfeldjet",
-            "status": "open",
-            "type": "Cable car",
-            "hours": "09:15 - 16:00",
-            "area": "Lech – Oberlech – Zürs",
-            "stale": false
-          },
-          {
             "name": "Bergbahn Lech-Oberlech",
             "status": "open",
             "type": "Cable car",
             "hours": "07:00 - 01:00",
-            "area": "Lech – Oberlech – Zürs",
-            "stale": false
-          },
-          {
-            "name": "Flexenbahn",
-            "status": "open",
-            "type": "Cable car",
-            "hours": "09:00 - 16:05",
             "area": "Lech – Oberlech – Zürs",
             "stale": false
           },
@@ -1149,42 +1133,66 @@
             "stale": false
           },
           {
-            "name": "Albonabahn I",
+            "name": "Seekopfbahn",
             "status": "open",
+            "type": "4-chair lift",
+            "hours": "09:00 - 16:00",
+            "area": "Lech – Oberlech – Zürs",
+            "stale": false
+          },
+          {
+            "name": "Superbabylift",
+            "status": "open",
+            "type": "T-bar",
+            "hours": "09:00 - 12:45",
+            "area": "Lech – Oberlech – Zürs",
+            "stale": false
+          },
+          {
+            "name": "Albonabahn I",
+            "status": "closed",
             "type": "Cable car",
             "hours": "08:30 - 16:00",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
           {
-            "name": "Galzigbahn",
-            "status": "open",
-            "type": "Funitel",
-            "hours": "08:45 - 16:15",
+            "name": "Albonabahn II",
+            "status": "closed",
+            "type": "Cable car",
+            "hours": "08:30 - 16:00",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
           {
-            "name": "Gampenbahn",
-            "status": "open",
-            "type": "4-chair lift",
-            "hours": "08:45 - 16:15",
-            "area": "St. Anton – St. Christoph – Stuben",
-            "stale": false
-          },
-          {
-            "name": "Kapallbahn",
-            "status": "open",
-            "type": "6-chair lift",
+            "name": "Albonagratbahn",
+            "status": "closed",
+            "type": "2-chair lift",
             "hours": "08:50 - 16:00",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
           {
-            "name": "Mattunbahn",
+            "name": "Angerlift",
+            "status": "closed",
+            "type": "T-bar",
+            "hours": "09:00 - 12:45",
+            "area": "St. Anton – St. Christoph – Stuben",
+            "stale": false
+          },
+          {
+            "name": "Arlenmähderbahn",
+            "status": "closed",
+            "type": "6-chair lift",
+            "hours": "09:00 - 16:10",
+            "area": "St. Anton – St. Christoph – Stuben",
+            "stale": false
+          },
+          {
+            "name": "Fangbahn",
             "status": "open",
             "type": "4-chair lift",
-            "hours": "08:50 - 16:15",
+            "hours": "08:45 - 16:30",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
@@ -1197,14 +1205,6 @@
             "stale": false
           },
           {
-            "name": "Nassereinbahn",
-            "status": "open",
-            "type": "Cable car",
-            "hours": "08:45 - 16:15",
-            "area": "St. Anton – St. Christoph – Stuben",
-            "stale": false
-          },
-          {
             "name": "Nassereinlift",
             "status": "open",
             "type": "T-bar",
@@ -1213,18 +1213,18 @@
             "stale": false
           },
           {
-            "name": "Osthangbahn",
+            "name": "Übungslift Gampen II",
             "status": "open",
-            "type": "4-chair lift",
-            "hours": "09:00 - 16:00",
+            "type": "T-bar",
+            "hours": "08:50 - 16:00",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
           {
-            "name": "Rauzlift",
+            "name": "Übungslift St. Christoph",
             "status": "open",
             "type": "T-bar",
-            "hours": "08:30 - 16:20",
+            "hours": "09:30 - 12:00",
             "area": "St. Anton – St. Christoph – Stuben",
             "stale": false
           },
@@ -1261,26 +1261,26 @@
             "stale": false
           },
           {
+            "name": "Kitzeliftle (Übungslift)",
+            "status": "closed",
+            "type": "T-bar",
+            "hours": null,
+            "area": "Warth-Schröcken",
+            "stale": false
+          },
+          {
+            "name": "Kuchlbahn",
+            "status": "open",
+            "type": "2-chair lift",
+            "hours": null,
+            "area": "Warth-Schröcken",
+            "stale": false
+          },
+          {
             "name": "Körbliftle",
             "status": "open",
             "type": "T-bar",
             "hours": "09:00 - 16:30",
-            "area": "Warth-Schröcken",
-            "stale": false
-          },
-          {
-            "name": "Salober-Jet",
-            "status": "open",
-            "type": "6-chair lift",
-            "hours": "09:00 - 16:15",
-            "area": "Warth-Schröcken",
-            "stale": false
-          },
-          {
-            "name": "Sonnen-Jet",
-            "status": "open",
-            "type": "6-chair lift",
-            "hours": "09:00 - 16:15",
             "area": "Warth-Schröcken",
             "stale": false
           },
@@ -1310,10 +1310,10 @@
           }
         ],
         "listed": 30,
-        "open": 30,
+        "open": 24,
         "expected_total": 85,
         "partial": true,
-        "fetched_at": "2026-12-11T05:56+01:00",
+        "fetched_at": "2026-12-11T09:09+01:00",
         "stale": false,
         "error": null,
         "note": null,
@@ -1355,18 +1355,18 @@
             "lo": -4.6,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 5.46,
-            "snow_summit_cm": 27.09
+            "snow_base_cm": 4.97,
+            "snow_summit_cm": 25.13
           },
           {
             "date": "2026-12-12",
             "d": "Sa 12.12.",
-            "hi": -3.0,
-            "lo": -5.8,
+            "hi": -3.4,
+            "lo": -5.1,
             "p": 95,
             "t": "snow",
-            "snow_base_cm": 3.71,
-            "snow_summit_cm": 3.73
+            "snow_base_cm": 2.66,
+            "snow_summit_cm": 1.77
           },
           {
             "date": "2026-12-13",
@@ -1401,8 +1401,8 @@
           {
             "date": "2026-12-16",
             "d": "Mi 16.12.",
-            "hi": 9.2,
-            "lo": 6.1,
+            "hi": 9.1,
+            "lo": 6.7,
             "p": 4,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -1411,15 +1411,15 @@
           {
             "date": "2026-12-17",
             "d": "Do 17.12.",
-            "hi": 6.5,
-            "lo": -3.1,
+            "hi": 6.7,
+            "lo": 3.4,
             "p": 32,
             "t": "precip",
             "snow_base_cm": 0.0,
             "snow_summit_cm": 0.0
           }
         ],
-        "updated_at": "2026-12-11T05:55+01:00"
+        "updated_at": "2026-12-11T09:09+01:00"
       }
     },
     {
@@ -1453,7 +1453,7 @@
           }
         ],
         "new_reported_cm": 4,
-        "fetched_at": "2026-12-11T05:55+01:00",
+        "fetched_at": "2026-12-11T09:09+01:00",
         "source_name": "Tirol Werbung (Sölden)",
         "source_note": null,
         "error": null,
@@ -1462,109 +1462,117 @@
             "name": "Village view",
             "area": "Sölden",
             "elevation": 1377,
-            "temp_c": 4.3,
+            "temp_c": 4.0,
             "snow_cm": 20.0,
-            "measured_at": "2026-12-11T05:40+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Gaislachkogl",
             "area": "Gaislachkogl",
             "elevation": 3048,
-            "temp_c": -8.9,
+            "temp_c": -9.1,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:28+01:00"
+            "measured_at": "2026-12-11T08:56+01:00"
           },
           {
             "name": "Gaislachkogl Mid Station",
             "area": "Gaislachkogl",
             "elevation": 2174,
-            "temp_c": -3.6,
+            "temp_c": -4.4,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:30+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Hochsölden",
             "area": "Giggijoch",
             "elevation": 2077,
-            "temp_c": -2.7,
+            "temp_c": -3.7,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:40+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Giggijoch",
             "area": "Giggijoch",
             "elevation": 2290,
-            "temp_c": -4.3,
+            "temp_c": -5.1,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:35+01:00"
+            "measured_at": "2026-12-11T08:55+01:00"
           },
           {
             "name": "Schwarzkogl Valley",
             "area": "Giggijoch",
             "elevation": 2580,
-            "temp_c": -6.0,
+            "temp_c": -6.1,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:40+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Rettenbach Glacier",
             "area": "Glacier",
             "elevation": 2680,
-            "temp_c": -6.3,
+            "temp_c": -6.7,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:40+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Schwarze Schneidbahn Middle Station",
             "area": "Glacier",
             "elevation": 3000,
-            "temp_c": -9.1,
+            "temp_c": -9.4,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:30+01:00"
+            "measured_at": "2026-12-11T08:55+01:00"
+          },
+          {
+            "name": "Schwarze Schneidbahn Mid Station",
+            "area": "Glacier",
+            "elevation": 3000,
+            "temp_c": -9.4,
+            "snow_cm": null,
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Tiefenbach Glacier Valley",
             "area": "Glacier",
             "elevation": 2800,
-            "temp_c": -8.3,
+            "temp_c": -8.5,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:40+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           },
           {
             "name": "Tiefenbach Glacier Mountain",
             "area": "Glacier",
             "elevation": 3250,
-            "temp_c": -10.8,
+            "temp_c": -11.1,
             "snow_cm": null,
-            "measured_at": "2026-12-11T05:30+01:00"
+            "measured_at": "2026-12-11T08:50+01:00"
           }
         ],
         "stations_source": "https://www.soelden.com/en/live-information/livecams",
         "stations_source_name": "Bergbahnen Sölden (Livecams)",
-        "stations_fetched_at": "2026-12-11T05:55+01:00",
+        "stations_fetched_at": "2026-12-11T09:09+01:00",
         "stations_stale": false,
         "stations_error": null,
         "model": {
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
-          "base_cm": 23,
-          "summit_cm": 56,
-          "new_24h_cm": 5.6,
-          "new_72h_cm": 12.4,
-          "updated_at": "2026-12-11T05:55+01:00"
+          "base_cm": 32,
+          "summit_cm": 80,
+          "new_24h_cm": 6.2,
+          "new_72h_cm": 13.4,
+          "updated_at": "2026-12-11T09:09+01:00"
         }
       },
       "weather": {
-        "temp_base": 0.7,
-        "temp_summit": -11.9,
-        "wind_summit": 45.4,
-        "gusts": 84.6,
-        "freezing_level": 2110.0,
+        "temp_base": 0.3,
+        "temp_summit": -12.5,
+        "wind_summit": 39.8,
+        "gusts": 77.0,
+        "freezing_level": 2070.0,
         "forecast_window": {
           "from": "2026-12-12T08:00",
           "to": "2026-12-12T16:00",
-          "max_gust": 38.9
+          "max_gust": 38.2
         },
-        "updated_at": "2026-12-11T05:55+01:00",
+        "updated_at": "2026-12-11T09:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -1855,27 +1863,27 @@
             "date": "2026-12-11",
             "d": "Fr 11.12.",
             "hi": 2.6,
-            "lo": -5.5,
+            "lo": -5.3,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 1.68,
-            "snow_summit_cm": 9.31
+            "snow_base_cm": 0.84,
+            "snow_summit_cm": 7.91
           },
           {
             "date": "2026-12-12",
             "d": "Sa 12.12.",
-            "hi": -2.1,
-            "lo": -10.0,
+            "hi": -2.6,
+            "lo": -9.3,
             "p": 78,
             "t": "snow",
-            "snow_base_cm": 0.98,
+            "snow_base_cm": 0.77,
             "snow_summit_cm": 0.91
           },
           {
             "date": "2026-12-13",
             "d": "So 13.12.",
             "hi": 2.7,
-            "lo": -9.4,
+            "lo": -9.5,
             "p": 85,
             "t": "snow",
             "snow_base_cm": 0.07,
@@ -1894,7 +1902,7 @@
           {
             "date": "2026-12-15",
             "d": "Di 15.12.",
-            "hi": 8.9,
+            "hi": 8.5,
             "lo": 1.9,
             "p": 62,
             "t": "snow",
@@ -1904,8 +1912,8 @@
           {
             "date": "2026-12-16",
             "d": "Mi 16.12.",
-            "hi": 13.0,
-            "lo": 9.1,
+            "hi": 12.2,
+            "lo": 8.7,
             "p": 4,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -1914,15 +1922,15 @@
           {
             "date": "2026-12-17",
             "d": "Do 17.12.",
-            "hi": 9.3,
-            "lo": -4.6,
+            "hi": 9.2,
+            "lo": 4.8,
             "p": 22,
-            "t": "precip",
+            "t": "snow",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.0
+            "snow_summit_cm": 0.07
           }
         ],
-        "updated_at": "2026-12-11T05:55+01:00"
+        "updated_at": "2026-12-11T09:09+01:00"
       }
     },
     {
@@ -1972,7 +1980,7 @@
             "summit_cm": 40,
             "new_reported_cm": 10,
             "measured_at": null,
-            "fetched_at": "2026-12-11T05:55+01:00",
+            "fetched_at": "2026-12-11T09:09+01:00",
             "stale": false,
             "error": null
           },
@@ -1985,13 +1993,13 @@
             "summit_cm": 0,
             "new_reported_cm": 0,
             "measured_at": null,
-            "fetched_at": "2026-12-11T05:55+01:00",
+            "fetched_at": "2026-12-11T09:09+01:00",
             "stale": false,
             "error": null
           }
         ],
         "new_reported_cm": null,
-        "fetched_at": "2026-12-11T05:55+01:00",
+        "fetched_at": "2026-12-11T09:09+01:00",
         "source_name": null,
         "source_note": null,
         "error": null,
@@ -2002,21 +2010,21 @@
           "summit_cm": 0,
           "new_24h_cm": 0.0,
           "new_72h_cm": 0.6,
-          "updated_at": "2026-12-11T05:55+01:00"
+          "updated_at": "2026-12-11T09:09+01:00"
         }
       },
       "weather": {
-        "temp_base": 5.2,
-        "temp_summit": -12.2,
-        "wind_summit": 8.5,
-        "gusts": 20.2,
-        "freezing_level": 1570.0,
+        "temp_base": 4.3,
+        "temp_summit": -13.1,
+        "wind_summit": 11.6,
+        "gusts": 24.5,
+        "freezing_level": 1440.0,
         "forecast_window": {
-          "from": "2026-12-11T08:00",
+          "from": "2026-12-11T09:00",
           "to": "2026-12-11T16:00",
-          "max_gust": 19.1
+          "max_gust": 24.5
         },
-        "updated_at": "2026-12-11T05:55+01:00",
+        "updated_at": "2026-12-11T09:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -2427,27 +2435,27 @@
             "date": "2026-12-11",
             "d": "Fr 11.12.",
             "hi": 5.8,
-            "lo": 0.2,
+            "lo": 0.1,
             "p": 100,
             "t": "snow",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 1.68
+            "snow_summit_cm": 2.1
           },
           {
             "date": "2026-12-12",
             "d": "Sa 12.12.",
-            "hi": 1.5,
-            "lo": -4.8,
+            "hi": 1.4,
+            "lo": -5.6,
             "p": 88,
             "t": "snow",
-            "snow_base_cm": 0.51,
-            "snow_summit_cm": 1.98
+            "snow_base_cm": 0.02,
+            "snow_summit_cm": 0.44
           },
           {
             "date": "2026-12-13",
             "d": "So 13.12.",
             "hi": 7.7,
-            "lo": -3.9,
+            "lo": -4.5,
             "p": 80,
             "t": "snow",
             "snow_base_cm": 0.0,
@@ -2466,7 +2474,7 @@
           {
             "date": "2026-12-15",
             "d": "Di 15.12.",
-            "hi": 9.9,
+            "hi": 10.9,
             "lo": 5.2,
             "p": 55,
             "t": "snow",
@@ -2476,8 +2484,8 @@
           {
             "date": "2026-12-16",
             "d": "Mi 16.12.",
-            "hi": 15.1,
-            "lo": 9.3,
+            "hi": 16.4,
+            "lo": 11.3,
             "p": 4,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -2486,15 +2494,15 @@
           {
             "date": "2026-12-17",
             "d": "Do 17.12.",
-            "hi": 12.2,
-            "lo": 2.7,
+            "hi": 12.7,
+            "lo": 8.8,
             "p": 29,
             "t": "snow",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.28
+            "snow_summit_cm": 0.07
           }
         ],
-        "updated_at": "2026-12-11T05:55+01:00"
+        "updated_at": "2026-12-11T09:09+01:00"
       }
     }
   ],
