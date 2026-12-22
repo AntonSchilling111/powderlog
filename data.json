@@ -2,7 +2,7 @@
   "meta": {
     "app": "Powderlog",
     "schema_version": 1,
-    "updated_at": "2026-12-22T17:01+01:00",
+    "updated_at": "2026-12-22T20:10+01:00",
     "updated_by": "update_agent.py",
     "notes": "Statische Felder sind Näherungswerte und vom Agenten zu verifizieren. Live-Felder (null) werden vom Update-Agenten gefüllt. Nie Werte erfinden: unbekannt = null. Webcams: nur Verweise auf die Betreiberseiten (page_url), keine eingebetteten Bilder; image_url bleibt null, bis eine offizielle Bild-URL freigegeben ist.",
     "units": {
@@ -109,19 +109,19 @@
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
           "base_cm": 45,
           "summit_cm": 80,
-          "new_24h_cm": 0.4,
+          "new_24h_cm": 0.2,
           "new_72h_cm": 8.2,
-          "updated_at": "2026-12-22T17:00+01:00"
+          "updated_at": "2026-12-22T20:09+01:00"
         }
       },
       "weather": {
-        "temp_base": -2.5,
-        "temp_summit": -6.0,
-        "wind_summit": 5.2,
-        "gusts": 12.6,
-        "freezing_level": 1740.0,
+        "temp_base": -4.7,
+        "temp_summit": -7.2,
+        "wind_summit": 11.2,
+        "gusts": 18.4,
+        "freezing_level": 1650.0,
         "forecast_window": null,
-        "updated_at": "2026-12-22T17:00+01:00",
+        "updated_at": "2026-12-22T20:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -504,7 +504,7 @@
         "open": 25,
         "expected_total": 26,
         "partial": false,
-        "fetched_at": "2026-12-22T17:00+01:00",
+        "fetched_at": "2026-12-22T20:09+01:00",
         "stale": false,
         "error": null,
         "note": "Status aus Symbolen der Seite; unbekannte Symbole werden als 'unknown' gespeichert.",
@@ -542,7 +542,7 @@
             "date": "2026-12-22",
             "d": "Di 22.12.",
             "hi": -1.3,
-            "lo": -5.2,
+            "lo": -5.1,
             "p": 10,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -552,21 +552,21 @@
             "date": "2026-12-23",
             "d": "Mi 23.12.",
             "hi": -1.7,
-            "lo": -5.5,
+            "lo": -5.3,
             "p": 83,
             "t": "snow",
-            "snow_base_cm": 1.58,
-            "snow_summit_cm": 1.92
+            "snow_base_cm": 0.07,
+            "snow_summit_cm": 0.23
           },
           {
             "date": "2026-12-24",
             "d": "Do 24.12.",
-            "hi": -0.4,
-            "lo": -4.2,
+            "hi": -0.0,
+            "lo": -3.6,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 35.88,
-            "snow_summit_cm": 38.59
+            "snow_base_cm": 41.74,
+            "snow_summit_cm": 45.43
           },
           {
             "date": "2026-12-25",
@@ -591,25 +591,25 @@
           {
             "date": "2026-12-27",
             "d": "So 27.12.",
-            "hi": 2.1,
-            "lo": -5.7,
+            "hi": 2.9,
+            "lo": -0.5,
             "p": 33,
             "t": "snow",
-            "snow_base_cm": 0.21,
-            "snow_summit_cm": 0.21
+            "snow_base_cm": 0.07,
+            "snow_summit_cm": 0.07
           },
           {
             "date": "2026-12-28",
             "d": "Mo 28.12.",
-            "hi": 2.6,
-            "lo": -5.7,
+            "hi": -0.3,
+            "lo": -2.1,
             "p": 33,
-            "t": "precip",
-            "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.0
+            "t": "snow",
+            "snow_base_cm": 0.35,
+            "snow_summit_cm": 0.35
           }
         ],
-        "updated_at": "2026-12-22T17:00+01:00"
+        "updated_at": "2026-12-22T20:09+01:00"
       }
     },
     {
@@ -658,7 +658,7 @@
           }
         ],
         "new_reported_cm": null,
-        "fetched_at": "2026-12-22T17:00+01:00",
+        "fetched_at": "2026-12-22T20:09+01:00",
         "source_name": null,
         "source_note": null,
         "error": "Lech Zürs (Vorarlberg): keine Schneehöhen im Seitentext gefunden (Seite geändert, per JavaScript geladen oder keine Meldung)",
@@ -672,7 +672,7 @@
             "summit_cm": 185,
             "new_reported_cm": 25,
             "measured_at": null,
-            "fetched_at": "2026-12-22T17:00+01:00",
+            "fetched_at": "2026-12-22T20:09+01:00",
             "stale": false,
             "error": null
           },
@@ -685,32 +685,32 @@
             "summit_cm": null,
             "new_reported_cm": null,
             "measured_at": null,
-            "fetched_at": "2026-12-22T17:00+01:00",
+            "fetched_at": "2026-12-22T20:09+01:00",
             "stale": true,
             "error": "keine Schneehöhen im Seitentext gefunden (Seite geändert, per JavaScript geladen oder keine Meldung)"
           }
         ],
         "model": {
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
-          "base_cm": 91,
-          "summit_cm": 99,
-          "new_24h_cm": 0.1,
+          "base_cm": 87,
+          "summit_cm": 95,
+          "new_24h_cm": 0.0,
           "new_72h_cm": 10.1,
-          "updated_at": "2026-12-22T17:00+01:00"
+          "updated_at": "2026-12-22T20:09+01:00"
         }
       },
       "weather": {
-        "temp_base": 0.3,
-        "temp_summit": -9.4,
-        "wind_summit": 7.4,
-        "gusts": 10.8,
-        "freezing_level": 1920.0,
+        "temp_base": -0.8,
+        "temp_summit": -9.8,
+        "wind_summit": 6.3,
+        "gusts": 17.6,
+        "freezing_level": 1890.0,
         "forecast_window": {
           "from": "2026-12-23T08:00",
           "to": "2026-12-23T16:00",
-          "max_gust": 31.7
+          "max_gust": 28.8
         },
-        "updated_at": "2026-12-22T17:00+01:00",
+        "updated_at": "2026-12-22T20:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -1313,7 +1313,7 @@
         "open": 30,
         "expected_total": 85,
         "partial": true,
-        "fetched_at": "2026-12-22T17:00+01:00",
+        "fetched_at": "2026-12-22T20:09+01:00",
         "stale": false,
         "error": null,
         "note": null,
@@ -1361,22 +1361,22 @@
           {
             "date": "2026-12-23",
             "d": "Mi 23.12.",
-            "hi": 0.5,
-            "lo": -1.6,
+            "hi": 0.4,
+            "lo": -1.1,
             "p": 93,
             "t": "snow",
-            "snow_base_cm": 0.21,
-            "snow_summit_cm": 1.02
+            "snow_base_cm": 0.0,
+            "snow_summit_cm": 0.07
           },
           {
             "date": "2026-12-24",
             "d": "Do 24.12.",
-            "hi": 3.2,
-            "lo": -1.6,
+            "hi": 3.0,
+            "lo": -1.1,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 4.76,
-            "snow_summit_cm": 44.36
+            "snow_base_cm": 1.26,
+            "snow_summit_cm": 39.2
           },
           {
             "date": "2026-12-25",
@@ -1402,24 +1402,24 @@
             "date": "2026-12-27",
             "d": "So 27.12.",
             "hi": 6.3,
-            "lo": -2.4,
+            "lo": 1.1,
             "p": 41,
             "t": "snow",
-            "snow_base_cm": 0.21,
+            "snow_base_cm": 0.0,
             "snow_summit_cm": 0.21
           },
           {
             "date": "2026-12-28",
             "d": "Mo 28.12.",
-            "hi": 4.7,
-            "lo": -2.5,
+            "hi": 2.1,
+            "lo": -0.7,
             "p": 39,
-            "t": "snow",
-            "snow_base_cm": 0.7,
-            "snow_summit_cm": 0.84
+            "t": "precip",
+            "snow_base_cm": 0.0,
+            "snow_summit_cm": 0.0
           }
         ],
-        "updated_at": "2026-12-22T17:00+01:00"
+        "updated_at": "2026-12-22T20:09+01:00"
       }
     },
     {
@@ -1453,7 +1453,7 @@
           }
         ],
         "new_reported_cm": 0,
-        "fetched_at": "2026-12-22T17:00+01:00",
+        "fetched_at": "2026-12-22T20:09+01:00",
         "source_name": "Tirol Werbung (Sölden)",
         "source_note": null,
         "error": null,
@@ -1464,7 +1464,7 @@
             "elevation": 2680,
             "temp_c": -10.1,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Schwarze Schneidbahn Middle Station",
@@ -1480,7 +1480,7 @@
             "elevation": 3000,
             "temp_c": -10.2,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Tiefenbach Glacier Valley",
@@ -1488,7 +1488,7 @@
             "elevation": 2800,
             "temp_c": -9.0,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Tiefenbach Glacier Mountain",
@@ -1496,7 +1496,7 @@
             "elevation": 3250,
             "temp_c": -10.4,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Hochsölden",
@@ -1504,7 +1504,7 @@
             "elevation": 2077,
             "temp_c": -2.7,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Giggijoch",
@@ -1520,7 +1520,7 @@
             "elevation": 2580,
             "temp_c": -9.6,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:50+01:00"
           },
           {
             "name": "Gaislachkogl",
@@ -1536,7 +1536,7 @@
             "elevation": 2174,
             "temp_c": -6.3,
             "snow_cm": null,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           },
           {
             "name": "Village view",
@@ -1544,35 +1544,35 @@
             "elevation": 1377,
             "temp_c": 8.9,
             "snow_cm": 20.0,
-            "measured_at": "2026-12-22T16:40+01:00"
+            "measured_at": "2026-12-22T19:40+01:00"
           }
         ],
         "stations_source": "https://www.soelden.com/en/live-information/livecams",
         "stations_source_name": "Bergbahnen Sölden (Livecams)",
-        "stations_fetched_at": "2026-12-22T17:00+01:00",
+        "stations_fetched_at": "2026-12-22T20:09+01:00",
         "stations_stale": false,
         "stations_error": null,
         "model": {
           "source": "Open-Meteo Modell (kein Messwert vom Skigebiet)",
-          "base_cm": 44,
-          "summit_cm": 79,
+          "base_cm": 42,
+          "summit_cm": 75,
           "new_24h_cm": 0.0,
           "new_72h_cm": 7.6,
-          "updated_at": "2026-12-22T17:00+01:00"
+          "updated_at": "2026-12-22T20:09+01:00"
         }
       },
       "weather": {
-        "temp_base": -0.5,
-        "temp_summit": -13.5,
-        "wind_summit": 8.2,
-        "gusts": 10.4,
-        "freezing_level": 2000.0,
+        "temp_base": -2.5,
+        "temp_summit": -14.8,
+        "wind_summit": 12.6,
+        "gusts": 15.1,
+        "freezing_level": 1910.0,
         "forecast_window": {
           "from": "2026-12-23T08:00",
           "to": "2026-12-23T16:00",
           "max_gust": 24.5
         },
-        "updated_at": "2026-12-22T17:00+01:00",
+        "updated_at": "2026-12-22T20:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -1873,21 +1873,21 @@
             "date": "2026-12-23",
             "d": "Mi 23.12.",
             "hi": -0.9,
-            "lo": -7.1,
+            "lo": -6.8,
             "p": 35,
-            "t": "snow",
-            "snow_base_cm": 0.09,
-            "snow_summit_cm": 0.35
+            "t": "precip",
+            "snow_base_cm": 0.0,
+            "snow_summit_cm": 0.0
           },
           {
             "date": "2026-12-24",
             "d": "Do 24.12.",
             "hi": 2.7,
-            "lo": -3.5,
+            "lo": -3.9,
             "p": 100,
             "t": "snow",
-            "snow_base_cm": 12.67,
-            "snow_summit_cm": 50.56
+            "snow_base_cm": 7.42,
+            "snow_summit_cm": 43.73
           },
           {
             "date": "2026-12-25",
@@ -1912,25 +1912,25 @@
           {
             "date": "2026-12-27",
             "d": "So 27.12.",
-            "hi": 6.2,
-            "lo": -2.3,
+            "hi": 6.4,
+            "lo": 1.5,
             "p": 31,
-            "t": "snow",
+            "t": "precip",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.18
+            "snow_summit_cm": 0.0
           },
           {
             "date": "2026-12-28",
             "d": "Mo 28.12.",
-            "hi": 6.0,
-            "lo": -1.8,
+            "hi": 4.4,
+            "lo": -0.5,
             "p": 29,
-            "t": "snow",
-            "snow_base_cm": 0.28,
-            "snow_summit_cm": 0.77
+            "t": "precip",
+            "snow_base_cm": 0.0,
+            "snow_summit_cm": 0.0
           }
         ],
-        "updated_at": "2026-12-22T17:00+01:00"
+        "updated_at": "2026-12-22T20:09+01:00"
       }
     },
     {
@@ -1980,7 +1980,7 @@
             "summit_cm": 90,
             "new_reported_cm": 0,
             "measured_at": null,
-            "fetched_at": "2026-12-22T17:00+01:00",
+            "fetched_at": "2026-12-22T20:09+01:00",
             "stale": false,
             "error": null
           },
@@ -1993,13 +1993,13 @@
             "summit_cm": 0,
             "new_reported_cm": 0,
             "measured_at": null,
-            "fetched_at": "2026-12-22T17:00+01:00",
+            "fetched_at": "2026-12-22T20:09+01:00",
             "stale": false,
             "error": null
           }
         ],
         "new_reported_cm": null,
-        "fetched_at": "2026-12-22T17:00+01:00",
+        "fetched_at": "2026-12-22T20:09+01:00",
         "source_name": null,
         "source_note": null,
         "error": null,
@@ -2010,21 +2010,21 @@
           "summit_cm": 0,
           "new_24h_cm": 0.0,
           "new_72h_cm": 0.0,
-          "updated_at": "2026-12-22T17:00+01:00"
+          "updated_at": "2026-12-22T20:09+01:00"
         }
       },
       "weather": {
-        "temp_base": 1.7,
-        "temp_summit": -15.7,
-        "wind_summit": 5.5,
-        "gusts": 5.8,
-        "freezing_level": 1610.0,
+        "temp_base": 0.1,
+        "temp_summit": -17.3,
+        "wind_summit": 4.6,
+        "gusts": 9.0,
+        "freezing_level": 1450.0,
         "forecast_window": {
           "from": "2026-12-23T08:00",
           "to": "2026-12-23T16:00",
-          "max_gust": 5.8
+          "max_gust": 4.0
         },
-        "updated_at": "2026-12-22T17:00+01:00",
+        "updated_at": "2026-12-22T20:09+01:00",
         "source": "Open-Meteo",
         "source_note": null
       },
@@ -2435,7 +2435,7 @@
             "date": "2026-12-22",
             "d": "Di 22.12.",
             "hi": 6.7,
-            "lo": -0.5,
+            "lo": -1.1,
             "p": 3,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -2444,8 +2444,8 @@
           {
             "date": "2026-12-23",
             "d": "Mi 23.12.",
-            "hi": 4.4,
-            "lo": -1.0,
+            "hi": 4.1,
+            "lo": -0.5,
             "p": 13,
             "t": "precip",
             "snow_base_cm": 0.0,
@@ -2454,12 +2454,12 @@
           {
             "date": "2026-12-24",
             "d": "Do 24.12.",
-            "hi": 5.3,
-            "lo": 1.4,
+            "hi": 5.7,
+            "lo": 1.3,
             "p": 98,
             "t": "snow",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 33.93
+            "snow_summit_cm": 21.25
           },
           {
             "date": "2026-12-25",
@@ -2484,25 +2484,25 @@
           {
             "date": "2026-12-27",
             "d": "So 27.12.",
-            "hi": 6.4,
-            "lo": -0.5,
+            "hi": 10.2,
+            "lo": 3.3,
             "p": 32,
-            "t": "snow",
+            "t": "precip",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.42
+            "snow_summit_cm": 0.0
           },
           {
             "date": "2026-12-28",
             "d": "Mo 28.12.",
-            "hi": 9.9,
-            "lo": -0.5,
+            "hi": 7.4,
+            "lo": 3.1,
             "p": 31,
-            "t": "snow",
+            "t": "precip",
             "snow_base_cm": 0.0,
-            "snow_summit_cm": 0.42
+            "snow_summit_cm": 0.0
           }
         ],
-        "updated_at": "2026-12-22T17:00+01:00"
+        "updated_at": "2026-12-22T20:09+01:00"
       }
     }
   ],
